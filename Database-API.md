@@ -3,7 +3,7 @@ Most database-related actions are handled through the `database_schema` class:
 
 ## Constructors
 
-### `public function __construct($mysql)`
+### `__construct($mysql)`
 
 **Parameters**
 * `$mysql` _mysqli_ A previously-established MySQL connection.
