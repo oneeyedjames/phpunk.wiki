@@ -7,10 +7,10 @@ This section provides the main application architecture:
 * URL Router/Parser/Builder
 * User authorization
 
-## Database API
+## [Database API](https://github.com/oneeyedjames/phpunk/wiki/Database-API)
 This section provides the long-term data access that the main application architecture is built on:
-* Table structures and relationships
-* Queries and results
+* [Table structures and relationships](https://github.com/oneeyedjames/phpunk/wiki/Database-API#table-structures-and-relationships)
+* [Queries and results](https://github.com/oneeyedjames/phpunk/wiki/Database-API#queries-and-results)
 
 ## Utilities
 This section provides general-purpose classes and functions that are used by PHPunk but are not inherently related to the main application architecture:
