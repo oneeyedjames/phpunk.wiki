@@ -45,3 +45,12 @@ Returns whether a table with the given name has been defined in the database sch
 
 **Returns**
 * `TRUE` if the table name is defined, or `FALSE` otherwise.
+
+### `get_table($name)`
+Returns the `database_table` object with the given name.
+
+**Parameters**
+* `$name` _string_ The name of the database table.
+
+**Returns**
+* A `database_table` object if the table name is defined, or `FALSE` otherwise.
