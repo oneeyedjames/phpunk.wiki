@@ -48,5 +48,25 @@ There are two methods for running raw database queries. Both methods can be call
 ## Queries
 
 ## Results
+The `database_result` class implements a number of PHP interfaces.
+* `Iterator` allows the object to be used as the basis for a `foreach` loop.
+  * ex: `foreach ($result as $record) { /* do something with the record */ }`
+* `Countable` allows the object to passed to `count()` to find the number of record returned.
+  * ex: `$num_records = count($result);`
+* `ArrayAccess` allows each record in the result to be accessed as an array index.
+  * ex: `$record = $result[7];`
+* `JsonSerializable` allows the result to be serialized as a JSON object.
+  * ex: `echo json_encode($result);`
+
+In addition, the following public properties are available:
+* `found` returns the number of records in the database that match the query that return the current result, regardless of any LIMIT or OFFSET clauses.
+* `first` returns the first record in the result, or `NULL` if the result is empty.
 
 ## Records
+The `database_record` class implements these PHP interfaces:
+* `ArrayAccess` allows each field in the record to be accessed as an array index.
+  * ex: `$name = $record['name'];` _or_ `$name = $record->name;`
+* `JsonSerializable` allows the result to be serialized as a JSON object.
+  * ex: `echo json_encode($record);`
+
+In addition, the `toArray()` method can be called to return an associative array containing the raw field values.
