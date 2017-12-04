@@ -30,9 +30,9 @@ There are three methods dealing with individual records:
 
 ## Queries
 There are two methods for running raw database queries. Both methods can be called with an array of query parameters or a variable argument list.
-* `query($sql[, $params = array()])` runs a query that returns a result (ex: a SELECT query).
+* `query($sql[, $params = array()])` runs a query that returns a result.
   * Alternatively: `query($sql[, $param1[, $param2[, ...]]])`
-* `execute($sql, $params = array())` runs a query that doesn't return a result (ex: an INSERT query).
+* `execute($sql, $params = array())` runs a query that doesn't return a result.
   * Alternatively: `execute($sql[, $param1[, $param2[, ...]]])`
 
 # Table Structures and Relationships
