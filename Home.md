@@ -15,9 +15,10 @@ A phonebook app, for instance, might have resources like this:
 Behaviors in PHPunk fall into two categories: _actions_ are the transformations that your application's data undergoes while _views_ are the ways your application presents its data to its users. Most behaviors will be specific to a resource, although an application will generally have a few supplemental behaviors that are not. A dashboard view or login action are common examples of non-resource-specific behaviors.
 
 ### Actions
-
+Actions perform server-side tasks like saving and deleting records. By default, all resources will recognize actions for _save_ and _delete_.
 
 ### Views
+Views render content in various form factors for the web. By default, all resources will recognize views for _index_, _item_, _list_, _grid_, and _form_.
 
 # Major Concepts
 Conceptually, PHPunk can be understood in four sections. Each section addresses a specific set of needs for a typical web application, as described below.
