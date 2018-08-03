@@ -1,3 +1,24 @@
+# Resource-Oriented Architecture
+PHPunk is built around the idea that applications are fundamentally collections of data (referred to here as _resources_) with pre-defined transformations and presentations (collectively referred to here as _behaviors_).
+
+## Resources
+Resources are the construct that PHPunk uses to group data types with their type-specific behaviors. They are the backbone of a PHPunk application. PHPunk makes a few assumptions about the internal schema of your application's resources:
+* Each resource contains a field called `id` that uniquely identifies each object
+* Resources will generally have relationships to each other. (More on this in the database section.)
+
+A phonebook app, for instance, might have resources like this:
+* Contact
+* PhoneNumber
+* PhoneNumberType
+
+## Behaviors
+Behaviors in PHPunk fall into two categories: _actions_ are the transformations that your application's data undergoes while _views_ are the ways your application presents its data to its users. Most behaviors will be specific to a resource, although an application will generally have a few supplemental behaviors that are not. A dashboard view or login action are common examples of non-resource-specific behaviors.
+
+### Actions
+
+
+### Views
+
 # Major Concepts
 Conceptually, PHPunk can be understood in four sections. Each section addresses a specific set of needs for a typical web application, as described below.
 
