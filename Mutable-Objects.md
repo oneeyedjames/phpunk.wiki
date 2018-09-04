@@ -1,7 +1,5 @@
-Many objects in the PHPunk framework can be used with common array-like or simple object-like syntax. For example, database result objects can be used as the basis of a `foreach` loop, just like an array.
-
-# Traits
-PHPunk provides two PHP traits to allow simplified syntax when working with framework objects.
+# Collectible/Mutable Objects
+Many objects in the PHPunk framework can be used with common array-like or simple object-like syntax. For example, database result objects can be used as the basis of a `foreach` loop, just like an array. PHPunk provides two PHP traits to allow simplified syntax when working with framework objects.
 
 ## Collectible
 The `collectible` trait supports array-like syntax, as well as the base implementation for storing and accessing internal data. It implements the following interfaces to support common language constructs for arrays. For convenience, these interfaces are all bundled into a single interface called `collection`.
