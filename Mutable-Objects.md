@@ -13,4 +13,13 @@ The `collectible` trait supports array-like syntax, as well as the base implemen
 
 ## Mutable Trait
 The `mutable` trait inherits from the `collectible` trait and supports simple object-like syntax.
-* 
+* Getters/Setters:
+    * `$var = $obj->key;`
+    * `$obj->key = $var;`
+    * `$boolvar = isset($obj->key);`
+    * `unset($obj->key);`
+* Map-like Methods:
+    * `$var = $obj->get('key');`
+    * `$obj->put('key', $var);`
+    * `$boolvar = $obj->has('key');`
+    * `$obj->remove('key');`
