@@ -25,7 +25,7 @@ Conceptually, PHPunk can be understood in four sections. Each section addresses 
 
 ## Application Components
 This section provides the main application architecture:
-* Controllers & Templates
+* Models, Controllers & Templates
 * URL Router/Parser/Builder
 * User authorization
 
