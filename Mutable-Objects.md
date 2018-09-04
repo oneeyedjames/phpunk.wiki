@@ -23,3 +23,11 @@ The `mutable` trait inherits from the `collectible` trait and supports simple ob
     * `$obj->put('key', $var);`
     * `$boolvar = $obj->has('key');`
     * `$obj->remove('key');`
+
+The `get()` method also supports an optional second argument to provide a default value if the specified key does not exist. For example, in the following example:
+
+`$name = $obj->get('name', 'n/a');`
+
+The `$name` variable will contain the string 'n/a' if the object doesn't contain a value for the key 'name'. The same behavior can also be accessed by using the key as the method name and the default value as the only argument. The previous example could be rewritten like so:
+
+`$name = $obj->name('n/a');`
