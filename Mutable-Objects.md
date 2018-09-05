@@ -35,8 +35,8 @@ The `$name` variable will contain the string 'n/a' if the object doesn't contain
 ## Object Class
 The dubiously-named `object` class is a general-purpose class that uses the `mutable` and `collectible` traits. It adds a constructor that can receive the data to be stored in the object in multiple forms:
 * as an array (indexed or associative)
-* as a vanilla object (field name become keys)
-* as an object with the `collectible` trait
+* as a vanilla object (field names become keys)
+* as an object that uses the `collectible` trait
 * as an object that implements the `Iterator` interface
 
 The `object` class also implements the `JsonSerializable` interface so that instances can be passed as-is into the `json_serialize()` function and only output the key-value pairs that have been populated on the object:
