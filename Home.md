@@ -36,7 +36,7 @@ This section provides the long-term data access that the main application archit
 
 ## Utilities
 This section provides general-purpose classes and functions that are used by PHPunk but are not inherently related to the main application architecture:
-* Mutable objects
+* [Mutable objects](https://github.com/oneeyedjames/phpunk/wiki/Mutable-Objects)
 * Secure tokens
 * Data caching
 
