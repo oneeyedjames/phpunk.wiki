@@ -1,5 +1,5 @@
 # Resource-Oriented Architecture
-PHPunk is built around the idea that applications are fundamentally collections of data (referred to here as _resources_) with pre-defined transformations and presentations (collectively referred to here as _behaviors_).
+PHPunk is built around the idea that applications are fundamentally collections of data (referred to here as _resources_) with pre-defined representations and transformations (collectively referred to here as _behaviors_).
 
 ## Resources
 Resources are the construct that PHPunk uses to group data types with their type-specific behaviors. They are the backbone of a PHPunk application. PHPunk makes a few assumptions about the internal schema of your application's resources:
