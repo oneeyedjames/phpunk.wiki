@@ -1,5 +1,5 @@
 # Database Schema
-Most database-related actions are handled through the `database_schema` class. The public methods on this class fall into four categories.
+Most database-related actions are handled through the `\PHPunk\Database\schema` class. The public methods on this class fall into four categories.
 
 ## Tables
 There are five methods dealing with tables:
@@ -48,7 +48,7 @@ There are two methods for running raw database queries. Both methods can be call
 ## Queries
 
 ## Results
-The `database_result` class implements a number of PHP interfaces.
+The `\PHPunk\Database\result` class implements a number of PHP interfaces.
 * `Iterator` allows the object to be used as the basis for a `foreach` loop.
   * ex: `foreach ($result as $record) { /* do something with the record */ }`
 * `Countable` allows the object to passed to `count()` to find the number of record returned.
@@ -63,7 +63,7 @@ In addition, the following public properties are available:
 * `first` returns the first record in the result, or `NULL` if the result is empty.
 
 ## Records
-The `database_record` class implements these PHP interfaces:
+The `\PHPunk\Database\record` class implements these PHP interfaces:
 * `ArrayAccess` allows each field in the record to be accessed as an array index.
   * ex: `$name = $record['name'];` _or_ `$name = $record->name;`
 * `JsonSerializable` allows the result to be serialized as a JSON object.
